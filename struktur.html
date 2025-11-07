@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Struktur Organisasi - Tangan Harapan</title>
+  <link rel="icon" href="images/tgnharapan.png" type="image/x-icon">
+</head>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Nunito:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      color: #1a237e;
+    }
+
+    header {
+      background: #64b5f6;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2em;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+
+    main {
+      padding: 50px 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+    }
+
+    /* Layout struktur - 3 kolom sejajar */
+    .level {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      justify-items: center;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .member {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+    }
+
+    .member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    }
+
+    .member img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .member h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.1em;
+      color: #0d47a1;
+      margin: 10px 0 5px;
+    }
+
+    .member p {
+      font-size: 0.95em;
+      color: #1a237e;
+      margin-bottom: 15px;
+    }
+
+    a.back-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #42a5f5, #64b5f6);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 40px;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    a.back-btn:hover {
+      background: linear-gradient(90deg, #64b5f6, #90caf9);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background: #64b5f6;
+      color: white;
+      text-align: center;
+      padding: 20px 15px;
+      font-size: 0.95em;
+      letter-spacing: 0.5px;
+      box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .member {
+        width: 100%;
+      }
+
+      .member img {
+        height: 180px;
+      }
+
+      header h1 {
+        font-size: 1.6em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Struktur Lembaga Tangan Harapan</h1>
+  </header>
+
+  <main>
+
+    <div class="level">
+      <div class="member">
+        <img src="images/vinna.jpg" alt="Vinna Olivia">
+        <h3>Vinna Olivia</h3>
+        <p>Kepala Lembaga</p>
+      </div>
+      <div class="member">
+        <img src="images/olip.jpg" alt="Nurul Kholifa">
+        <h3>Nurul Kholifa</h3>
+        <p>Wakil Kepala Lembaga</p>
+      </div>
+      <div class="member">
+        <img src="images/nuril.jpg" alt="Nuril Fadilah">
+        <h3>Nuril Fadilah</h3>
+        <p>Bendahara Umum</p>
+      </div>
+    </div>
+
+    <div class="level">
+      <div class="member">
+        <img src="images/alis.jpg" alt="Alissya Aura Maharani">
+        <h3>Alissya Aura Maharani</h3>
+        <p>Sekretaris Umum</p>
+      </div>
+      <div class="member">
+        <img src="images/nenah.jpg" alt="Siti Sunenah">
+        <h3>Siti Sunenah</h3>
+        <p>Koordinator Humas</p>
+      </div>
+      <div class="member">
+        <img src="images/echa.jpg" alt="Siti Ayesha Maharani Syam">
+        <h3>Siti Ayesha Maharani Syam</h3>
+        <p>Koordinator Lapangan</p>
+      </div>
+    </div>
+
+    <div class="level">
+      <div class="member">
+        <h3>Staff-staff Lainnya</h3>
+        <p>Tim Pendukung</p>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tangan Harapan | “Satu Pemberian, Seribu Senyuman.”</p>
+  </footer>
+</body>
+</html>
